@@ -65,12 +65,12 @@ Para esta etapa utilicé inteligencia artificial como herramienta de apoyo para 
 ```
 Turismo/
 ├── imagenes/
-├── index.html
+├── README.md
 ├── caminito.html
 ├── colon.html
+├── index.html
 ├── obelisco.html
-├── style.css
-└── README.md
+└── style.css
 ```
 
 ## 📖 Aprendizaje
